@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://free-placeholder-image.codama.dev/sitemap.xml
